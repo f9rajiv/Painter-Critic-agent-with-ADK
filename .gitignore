@@ -1,0 +1,17 @@
+# Secrets: never commit
+.env
+
+# Rebuilt from requirements.txt
+.venv/
+
+# Python and pytest caches
+__pycache__/
+.pytest_cache/
+
+# macOS folder metadata
+.DS_Store
+
+.vscode/
+
+# Throwaway Stage 1 experiments, kept locally only
+spikes/

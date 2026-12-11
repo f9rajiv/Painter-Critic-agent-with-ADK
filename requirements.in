@@ -1,0 +1,7 @@
+# Packages this project uses directly.
+# Generate requirements.txt with:
+#   uv pip compile requirements.in -o requirements.txt
+google-adk==2.14.1
+litellm==1.109.1
+pillow
+pytest
