@@ -154,7 +154,7 @@ Without a subject already set, "who are you" goes to the checker like any reques
 
 ## Observations on the Painter's output images
 
-I kept eight runs because each one shows something different. The older ones were made before some of the fixes above, so the last column says which version of the code produced them.
+I kept these runs because each one shows something different. The older ones were made before some of the fixes above, so the last column says which version of the code produced them.
 
 | Folder | Request | Rounds | How it ended | Code version |
 | --- | --- | --- | --- | --- |
