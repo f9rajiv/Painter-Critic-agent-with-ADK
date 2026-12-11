@@ -8,7 +8,7 @@ I also added a small third agent at the start. You write what you want drawn, an
 
 ## How to run the code
 
-You need Python 3.11 or newer.
+You need Python 3.11 or newer. Check with `python3 --version` first. If it shows an older version, use a newer one in the first command below, for example `python3.12 -m venv .venv`.
 
 ```bash
 python3 -m venv .venv
@@ -45,7 +45,7 @@ For quick tests you can lower the round limit. The Critic can still stop earlier
 python main.py "a red apple on a table" --rounds 3
 ```
 
-The unit tests do not need the model or the network.
+The unit tests do not need the model or the network. They only need the `.env` file to exist, so run them after the `cp` step above. The placeholder values are enough.
 
 ```bash
 python -m pytest
@@ -73,7 +73,7 @@ You will see a `DeprecationWarning` for `LoopAgent` and `SequentialAgent`. ADK 2
 | `agents/painter.py` | The Painter, saving each round and noticing when nothing changed |
 | `agents/critic.py` | The Critic, its feedback format, the JSON clean-up, the build log and the stop |
 | `canvas.py` | The canvas and the six drawing tools, plain Python with no ADK |
-| `tests/` | 21 unit tests |
+| `tests/` | 23 unit tests |
 | `evals/` | Three evaluations against the model |
 | `runs/` | The runs I kept, see the observations below |
 
@@ -140,7 +140,7 @@ In another run the Critic got stuck. It asked fourteen times for a line that was
 
 ## Tests and evaluations
 
-There are 21 unit tests that run without the model. 12 check the drawing tools pixel by pixel, including bad arguments. The rest cover the stop rule, the JSON clean-up, the build log and the stall detection.
+There are 23 unit tests that run without the model. 12 check the drawing tools pixel by pixel, including bad arguments. The rest cover the stop rule, the JSON clean-up, the build log, the stall detection and the run folder names.
 
 The evaluations use the real model.
 
